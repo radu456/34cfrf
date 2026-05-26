@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ro">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecția 1 - Ideea Poveștii</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    .quiz-btn { transition: all 0.2s; }
+    .quiz-btn.correct { background: #22c55e !important; color: white !important; }
+    .quiz-btn.wrong { background: #ef4444 !important; color: white !important; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/resizing_sdk.js" type="text/javascript"></script>
+ </head>
+ <body data-template-id="__page-root" class="min-h-screen w-full">
+  <div class="max-w-3xl mx-auto p-6 space-y-8 pb-16">
+   <header class="text-center">
+    <h1 data-template-id="lesson-title" class="canva-text font-bold"></h1>
+    <p data-template-id="lesson-meta" class="canva-text mt-2"></p>
+   </header><!-- Story Section -->
+   <section data-template-id="story-section" class="canva-card rounded-2xl p-6 space-y-4">
+    <h2 data-template-id="story-heading" class="canva-text font-bold"></h2>
+    <div class="space-y-3 text-base leading-relaxed">
+     <p data-template-id="story-p1" class="canva-text"></p>
+     <p data-template-id="story-p2" class="canva-text"></p>
+     <p data-template-id="story-p3" class="canva-text"></p>
+     <p data-template-id="story-p4" class="canva-text"></p>
+     <p data-template-id="story-p5" class="canva-text"></p>
+     <p data-template-id="story-p6" class="canva-text"></p>
+     <p data-template-id="story-p7" class="canva-text"></p>
+     <p data-template-id="story-p8" class="canva-text"></p>
+     <p data-template-id="story-moral" class="canva-text font-bold text-center"></p>
+    </div>
+   </section><!-- Quiz Section -->
+   <section data-template-id="quiz-section" class="canva-card rounded-2xl p-6 space-y-6">
+    <h2 data-template-id="quiz-heading" class="canva-text font-bold"></h2>
+    <div class="space-y-2">
+     <p data-template-id="q1-text" class="canva-text font-medium"></p>
+     <div class="grid gap-2" id="q1"><button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="false">Un profesor</button> <button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="true">O creatură care ajută la începutul poveștii</button> <button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="false">Un robot</button>
+     </div>
+    </div>
+    <div class="space-y-2">
+     <p data-template-id="q2-text" class="canva-text font-medium"></p>
+     <div class="grid gap-2" id="q2"><button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="false">Doar din cărți</button> <button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="true">Din imaginație</button> <button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="false">Doar de la profesori</button>
+     </div>
+    </div>
+    <div class="space-y-2">
+     <p data-template-id="q3-text" class="canva-text font-medium"></p>
+     <div class="grid gap-2" id="q3"><button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="false">O temă pentru școală</button> <button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="true">O idee de poveste</button> <button class="quiz-btn text-left px-4 py-2 rounded-lg border border-gray-200 hover:bg-amber-50" data-correct="false">Un joc video</button>
+     </div>
+    </div>
+   </section><!-- Combination Game -->
+   <section data-template-id="game-section" class="canva-card rounded-2xl p-6 space-y-5">
+    <h2 data-template-id="game-heading" class="canva-text font-bold"></h2>
+    <p data-template-id="game-instructions" class="canva-text"></p>
+    <div class="space-y-4">
+     <fieldset><legend data-template-id="game-char-label" class="canva-text font-medium mb-2"></legend>
+      <div class="flex flex-wrap gap-3"><label class="cursor-pointer"><input type="radio" name="personaj" value="dragon" class="mr-1">🐉 Dragon</label> <label class="cursor-pointer"><input type="radio" name="personaj" value="copil" class="mr-1">👦 Copil</label> <label class="cursor-pointer"><input type="radio" name="personaj" value="robot" class="mr-1">🤖 Robot</label>
+      </div>
+     </fieldset>
+     <fieldset><legend data-template-id="game-place-label" class="canva-text font-medium mb-2"></legend>
+      <div class="flex flex-wrap gap-3"><label class="cursor-pointer"><input type="radio" name="loc" value="padure" class="mr-1">🌲 Pădure</label> <label class="cursor-pointer"><input type="radio" name="loc" value="spatiu" class="mr-1">🚀 Spațiu</label> <label class="cursor-pointer"><input type="radio" name="loc" value="scoala" class="mr-1">🏫 Școală</label>
+      </div>
+     </fieldset>
+     <fieldset><legend data-template-id="game-problem-label" class="canva-text font-medium mb-2"></legend>
+      <div class="flex flex-wrap gap-3"><label class="cursor-pointer"><input type="radio" name="problema" value="pierdut" class="mr-1">😰 S-a pierdut</label> <label class="cursor-pointer"><input type="radio" name="problema" value="misiune" class="mr-1">🎯 Are o misiune</label> <label class="cursor-pointer"><input type="radio" name="problema" value="cauta" class="mr-1">🔍 Caută ceva</label>
+      </div>
+     </fieldset>
+    </div>
+    <div><label data-template-id="game-write-label" for="story-textarea" class="canva-text font-medium block mb-2"></label> <textarea id="story-textarea" class="w-full border border-gray-300 rounded-lg p-3 min-h-[120px] focus:ring-2 focus:ring-amber-400 focus:outline-none" placeholder="Scrie povestea ta aici..."></textarea>
+    </div>
+   </section><!-- Dialogue Completion -->
+   <section data-template-id="dialogue-section" class="canva-card rounded-2xl p-6 space-y-5">
+    <h2 data-template-id="dialogue-heading" class="canva-text font-bold"></h2>
+    <div class="space-y-4">
+     <div class="space-y-1">
+      <p class="text-gray-700">— „Nu pot să fac asta!", spuse personajul.</p>
+      <p class="text-gray-700">— „Ba poți, pentru că <input type="text" class="border-b-2 border-amber-400 outline-none px-1 w-48">!"</p>
+     </div>
+     <div class="space-y-1">
+      <p class="text-gray-700">— „Mi-e frică să intru acolo…", șopti băiatul.</p>
+      <p class="text-gray-700">— „Nu te teme, eu <input type="text" class="border-b-2 border-amber-400 outline-none px-1 w-48">."</p>
+     </div>
+     <div class="space-y-1">
+      <p class="text-gray-700">— „De ce porți o pălărie atât de mare?"</p>
+      <p class="text-gray-700">— „Pentru că <input type="text" class="border-b-2 border-amber-400 outline-none px-1 w-48">!"</p>
+     </div>
+     <div class="space-y-1">
+      <p class="text-gray-700">— „Unde ai dispărut?"</p>
+      <p class="text-gray-700">— „Am fost să <input type="text" class="border-b-2 border-amber-400 outline-none px-1 w-48">."</p>
+     </div>
+     <div class="space-y-1">
+      <p class="text-gray-700">— „Vrei să fim prieteni?"</p>
+      <p class="text-gray-700">— „Da, pentru că <input type="text" class="border-b-2 border-amber-400 outline-none px-1 w-48">."</p>
+     </div>
+    </div>
+   </section>
+  </div>
+  <script src="/_sdk/editing_sdk.js"></script>
+  <script>
+    document.querySelectorAll('.quiz-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const parent = btn.parentElement;
+        if (parent.dataset.answered) return;
+        parent.dataset.answered = 'true';
+        if (btn.dataset.correct === 'true') {
+          btn.classList.add('correct');
+        } else {
+          btn.classList.add('wrong');
+          parent.querySelector('[data-correct="true"]').classList.add('correct');
+        }
+      });
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a01d2ff95c324860',t:'MTc3OTgwMjc4MQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
